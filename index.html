@@ -96,6 +96,97 @@ body{background:#fffdf8}
  .nav-links{background:#fffdf7;color:#365447;border-color:#d5c39f;
   box-shadow:0 16px 26px #3c50351a}
 }
+
+/* BLUSH ROSE + WATERCOLOR SAGE INVITATION THEME */
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+:root{--emerald:#556f62;--deep:#f1e7de;--green:#718c7b;--gold:#c6a777;--bright:#8a7058;--ivory:#fffdfb;--cream:#f8f2ec;--ink:#5b4a46;--muted:#786b66;--shadow:0 20px 58px #806d6340}
+body{background:#e9dfd7;color:var(--ink)}
+#intro,.hero,.families,.count-section,.events,.rsvp,.ending,.verse{
+ background-color:#fffdfb;
+ background-image:radial-gradient(ellipse at 83% 36%,#cfe8e154,transparent 45%),radial-gradient(ellipse at 20% 75%,#d9ebe061,transparent 43%),linear-gradient(140deg,#fffefa 12%,#f9fdfa 51%,#fffaf7);
+ color:var(--ink)
+}
+#intro{background-color:#e8dfd6;background-image:radial-gradient(ellipse at center,#fffdf9 3%,#f5f3eb 48%,#e4dcd2 100%);color:var(--ink)}
+.intro-content{background:#fffefaee;border:1px solid #d7c6b4;box-shadow:0 22px 55px #7b675f3a;padding:43px 30px;max-width:460px}
+.intro-content h1{color:#725852;font-family:var(--serif);font-weight:500}
+.intro-content p{color:#77645f}
+.intro-content .eyebrow{color:#947b66}
+.floral-intro{position:absolute;z-index:2;width:clamp(150px,30vw,350px);opacity:.94}
+#intro .floral-intro.tl{top:-50px;left:-35px;transform:rotate(180deg)}
+#intro .floral-intro.br{right:-30px;bottom:-45px;left:auto;transform:none}
+.env{filter:drop-shadow(0 18px 18px #96847c40)}
+.env-front{background:linear-gradient(140deg,#f6e9df,#eddbcd 55%,#d6baaa)}
+.env-flap{background:linear-gradient(155deg,#fff4ec,#e4cab9)}
+.env-back{background:#f7ebdc;border-color:#d7b690}
+.env-note{background:#fffdf9;color:#7d625b}
+.hero{padding:90px 22px 100px;min-height:calc(100svh - 67px)}
+.hero-arch{background:linear-gradient(120deg,#fffefbf5,#fafffbec);border:1px solid #e5d9ce;border-radius:2px;outline:1px solid #e9ddd0;outline-offset:-18px;box-shadow:0 24px 66px #8d84782d;padding:110px clamp(25px,5vw,65px) 83px;max-width:760px}
+.hero-arch:before{inset:26px;border:1px solid #e5d9ce;border-radius:1px}
+.hero .eyebrow,.hero-date,.hero-bismillah{color:#896f62}
+.hero-title{color:#6a504b;font-size:clamp(4.5rem,10vw,7.5rem)}
+.hero-title em{color:#ab817c}
+.hero-sub,.hero-location,.hero small{color:#776963}
+.hero-arch>p[style*="font:500"]{font-family:'Allura',var(--serif)!important;font-size:clamp(2.1rem,6vw,4rem)!important;line-height:1.16!important;color:#6c534e}
+.hero-arch>p[style*="font:500"] span{color:#b18479!important}
+.corner{width:clamp(155px,30vw,360px);opacity:.96;z-index:1;filter:drop-shadow(0 8px 10px #a3b4a52e)}
+.hero .corner.tr{top:-18px;right:-18px;transform:rotate(180deg)}
+.hero .corner.tl{top:-18px;left:-18px;transform:scaleX(-1) rotate(180deg)}
+.hero .corner.bl{bottom:-15px;left:-22px;transform:scaleX(-1)}
+.hero .corner.br{bottom:-15px;right:-22px;transform:none}
+.hero .lantern{opacity:.22;color:#b99b7d}
+.crescent{filter:none}
+.hero-arch .crescent{width:48px;height:48px;color:#b99b80!important}
+.nav{background:#fffaf8f2;color:#6b564e;border-bottom:1px solid #e1d5cc}
+.nav .brand,.brand{color:#98786c}
+.nav-links a:hover{color:#b17e79}
+.eyebrow{color:#98786c;letter-spacing:.22em}
+h1,h2,h3{color:#715c54}
+.line{background:linear-gradient(90deg,transparent,#d3b795,transparent)}
+.btn,.btn.gold{background:linear-gradient(105deg,#d9bcb0,#c5a398);color:#493d38;border:1px solid #c1a294;box-shadow:0 6px 19px #ad908122}
+.btn:hover,.btn.gold:hover{background:#ecd2c7;color:#4e4038}
+.btn.ghost{background:#fffafa;color:#785e56}
+.hero .btn.light{background:#f9ece6;color:#70554f;border-color:#cfb9aa}
+.hero .btn.light:hover{background:#f1dfd7}
+.arched-panel{background:#fffffff0;border-radius:46% 46% 3px 3px/12% 12% 3px 3px}
+.arched-panel .arabic,.closing-dua{color:#647d6e}
+.verse-translation{color:#796b65}
+.family-intro{color:#6e625c}
+.couple-card,.event-card{background:#ffffffef;border-color:#dfc7b6;box-shadow:0 16px 40px #826f641e}
+.couple-card:before{border-color:#eddcd1}
+.couple-card h3,.event-card h3{color:#765850}
+.couple-card h3 span{color:#b48d7f}
+.couple-card .parents,.blessing-list{color:#776f68}
+.count-section h2,.rsvp h2{color:#705a52}
+.count-section .eyebrow,.rsvp .eyebrow{color:#977b66}
+.count-grid>div{border-color:#dfcab9;background:#fffdfa;box-shadow:0 8px 18px #bba8a11b}
+.count-grid strong{color:#876b62}
+.count-grid span{color:#7b706a}
+.event-card .event-day{color:#92786c}
+#events .wrap>p{color:#99786e!important}
+.rsvp form{background:#fffefa}
+.field label{color:#765e54}
+.field input,.field select,.field textarea{border-color:#d9c9c0;color:#5f534e}
+#rsvpResult{background:#edf5ec;color:#557063}
+.ending .monogram{color:#99796d}
+.family-foot{color:#806e64}
+.footer{background:#eee5dc;color:#775f57;border-top:1px solid #ddc8b8}
+.footer .brand{color:#866c61}
+.float-tools button,.float-tools a{background:#fffbf7;color:#79665e;border-color:#d2baaa}
+.float-tools #waFloat{background:#458468;color:white}
+.music-panel{background:#fffdfa;border-color:#d8c3b6}
+.toast{background:#765f59;color:#fff}
+@media(max-width:720px){
+ .hero{padding:55px 16px 60px}
+ .hero-arch{padding:95px 27px 66px;outline-offset:-11px}
+ .hero-arch:before{inset:14px}
+ .corner{width:clamp(130px,42vw,260px);opacity:.62}
+ .hero .corner.tr{top:-35px;right:-35px}
+ .hero .corner.bl{bottom:-38px;left:-35px}
+ .hero .corner.tl,.hero .corner.br{opacity:.32}
+ .nav-links{background:#fffaf8;color:#785f56}
+ .intro-content{padding:30px 15px}
+ .floral-intro{opacity:.55}
+}
 </style>
 </head><body>
 <!-- Original inline SVG decorations; no image downloads required. -->
@@ -106,12 +197,48 @@ body{background:#fffdf8}
 <symbol id="archsymbol" viewBox="0 0 100 130"><path d="M13 120V54Q13 29 50 10 87 29 87 54v66Z" stroke="currentColor" stroke-width="2" fill="none"/><path d="M23 110V58Q23 39 50 24 77 39 77 58v52Z" stroke="currentColor" fill="none"/><path d="M38 100V80q12-19 24 0v20" stroke="currentColor" fill="none"/><path d="M50 24v-14m0 0q-10 0-10-9 2 11 12 8" stroke="currentColor" fill="none"/></symbol>
 <symbol id="starsymbol" viewBox="0 0 100 100"><path d="m50 2 15 33 33 15-33 15-15 33-15-33L2 50l33-15Z" stroke="currentColor" fill="none"/><path d="m50 20 30 30-30 30-30-30Z" fill="none" stroke="currentColor"/><circle cx="50" cy="50" r="9" fill="currentColor"/></symbol>
 <symbol id="petal" viewBox="0 0 100 100"><circle cx="50" cy="50" r="10" fill="currentColor"/><g fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="50" cy="26" rx="13" ry="23"/><ellipse cx="50" cy="74" rx="13" ry="23"/><ellipse cx="26" cy="50" rx="23" ry="13"/><ellipse cx="74" cy="50" rx="23" ry="13"/></g></symbol>
-</defs></svg>
+<symbol id="rose-bouquet" viewBox="0 0 480 480">
+<defs>
+ <linearGradient id="sageLeaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bfd7be"/><stop offset=".55" stop-color="#73a68a"/><stop offset="1" stop-color="#477d66"/></linearGradient>
+ <radialGradient id="rosePetal"><stop stop-color="#fff4ee"/><stop offset=".55" stop-color="#f7ccce"/><stop offset="1" stop-color="#d99aa4"/></radialGradient>
+ <radialGradient id="blushPetal"><stop stop-color="#fff8e9"/><stop offset=".7" stop-color="#edcfbd"/><stop offset="1" stop-color="#cfa48e"/></radialGradient>
+ <radialGradient id="goldBud"><stop stop-color="#f8e5b5"/><stop offset="1" stop-color="#c8a870"/></radialGradient>
+</defs>
+<g fill="none" stroke="#8dac8c" stroke-width="3" opacity=".75"><path d="M474 12Q330 150 255 282T0 456"/><path d="M453 36Q300 70 214 180M370 8Q284 95 292 178M300 222Q240 210 160 232M208 304Q146 250 68 274M110 370Q55 344 10 380"/></g>
+<g fill="url(#sageLeaf)" stroke="#739c7e" stroke-width="1.5" opacity=".92">
+<path d="M425 29Q340 -4 320 62Q377 99 425 29Z"/><path d="M390 68Q425 90 472 58Q463 4 390 68Z"/>
+<path d="M344 87Q279 44 234 116Q280 151 344 87Z"/><path d="M302 144Q377 128 391 192Q334 218 302 144Z"/>
+<path d="M272 190Q193 151 150 208Q203 260 272 190Z"/><path d="M246 236Q310 229 330 289Q277 310 246 236Z"/>
+<path d="M158 308Q102 252 44 312Q91 360 158 308Z"/><path d="M99 376Q130 322 192 340Q178 396 99 376Z"/>
+<path d="M58 419Q13 365 -9 421Q8 463 58 419Z"/>
+</g>
+<g stroke="#bba078" stroke-width="1.5" fill="none" opacity=".8"><path d="M415 17Q340 125 275 197"/><path d="M360 31Q366 67 382 90M329 61Q304 38 287 15M309 114Q329 124 342 145"/><path d="M197 229Q145 163 105 143M179 248Q154 213 137 190"/></g>
+<g fill="url(#goldBud)" opacity=".84"><circle cx="360" cy="92" r="6"/><circle cx="376" cy="112" r="5"/><circle cx="387" cy="130" r="8"/><circle cx="327" cy="127" r="5"/><circle cx="112" cy="160" r="5"/><circle cx="143" cy="189" r="6"/><circle cx="92" cy="134" r="4"/><circle cx="204" cy="256" r="5"/></g>
+<g transform="translate(359 121)">
+<ellipse cx="-52" cy="-20" rx="50" ry="38" fill="url(#rosePetal)" transform="rotate(-36 -52 -20)"/>
+<ellipse cx="45" cy="-28" rx="49" ry="38" fill="url(#rosePetal)" transform="rotate(37 45 -28)"/>
+<ellipse cx="-41" cy="35" rx="55" ry="43" fill="url(#rosePetal)" transform="rotate(22 -41 35)"/>
+<ellipse cx="42" cy="33" rx="52" ry="44" fill="url(#rosePetal)" transform="rotate(-25 42 33)"/>
+<ellipse cx="0" cy="-55" rx="41" ry="51" fill="url(#rosePetal)"/>
+<ellipse cx="0" cy="12" rx="53" ry="48" fill="url(#rosePetal)"/>
+<path d="M-27 5Q-38 -32 1 -34Q29 -33 28 -3Q22 23 -3 22Q-23 19 -13 -9Q-3 -21 9 -7Q18 7 2 9" fill="none" stroke="#c47c8c" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+</g>
+<g transform="translate(117 367) scale(.83)">
+<ellipse cx="-52" cy="-20" rx="50" ry="38" fill="url(#rosePetal)" transform="rotate(-36 -52 -20)"/>
+<ellipse cx="45" cy="-28" rx="49" ry="38" fill="url(#rosePetal)" transform="rotate(37 45 -28)"/>
+<ellipse cx="-41" cy="35" rx="55" ry="43" fill="url(#rosePetal)" transform="rotate(22 -41 35)"/>
+<ellipse cx="42" cy="33" rx="52" ry="44" fill="url(#rosePetal)" transform="rotate(-25 42 33)"/>
+<ellipse cx="0" cy="-55" rx="41" ry="51" fill="url(#rosePetal)"/>
+<ellipse cx="0" cy="12" rx="53" ry="48" fill="url(#rosePetal)"/>
+<path d="M-27 5Q-38 -32 1 -34Q29 -33 28 -3Q22 23 -3 22Q-23 19 -13 -9Q-3 -21 9 -7Q18 7 2 9" fill="none" stroke="#c47c8c" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+</g>
+<g transform="translate(285 293) scale(.42)"><ellipse cx="-32" cy="0" rx="42" ry="62" fill="url(#blushPetal)" transform="rotate(-45)"/><ellipse cx="36" cy="0" rx="42" ry="62" fill="url(#blushPetal)" transform="rotate(45)"/><ellipse cx="0" cy="24" rx="53" ry="48" fill="url(#blushPetal)"/><path d="M-15 4Q-15 -20 8 -15Q23 1 5 13" fill="none" stroke="#bd8d7e" stroke-width="6"/></g>
+</symbol></defs></svg>
 <div class="starfield" id="starfield" aria-hidden="true"></div>
-<div id="intro" role="region" aria-label="Opening wedding invitation"><div class="intro-content"><svg class="crescent" style="color:var(--bright)" aria-hidden="true"><use href="#moon"/></svg><span class="eyebrow">The Khan Family cordially invites you</span><h1>A Royal Walima</h1><p>Faith · Love · Blessings</p><div class="env" id="envelope" aria-hidden="true"><div class="env-back"></div><div class="env-note"><small lang="ar" dir="rtl">بِسْمِ اللَّهِ</small><span>With Love, The Khan Family</span></div><div class="env-front"></div><div class="env-flap"></div><div class="wax">K</div></div><button class="btn gold" id="openBtn">✦ &nbsp; Tap to Open Invitation</button><p style="font-size:.72rem;margin-top:16px">A celebration of two beautiful beginnings</p></div></div>
+<div id="intro" role="region" aria-label="Opening wedding invitation"><svg class="corner floral-intro tl" aria-hidden="true"><use href="#rose-bouquet"/></svg><svg class="corner floral-intro br" aria-hidden="true"><use href="#rose-bouquet"/></svg><div class="intro-content"><svg class="crescent" style="color:var(--bright)" aria-hidden="true"><use href="#moon"/></svg><span class="eyebrow">The Khan Family cordially invites you</span><h1>A Royal Walima</h1><p>Faith · Love · Blessings</p><div class="env" id="envelope" aria-hidden="true"><div class="env-back"></div><div class="env-note"><small lang="ar" dir="rtl">بِسْمِ اللَّهِ</small><span>With Love, The Khan Family</span></div><div class="env-front"></div><div class="env-flap"></div><div class="wax">K</div></div><button class="btn gold" id="openBtn">✦ &nbsp; Tap to Open Invitation</button><p style="font-size:.72rem;margin-top:16px">A celebration of two beautiful beginnings</p></div></div>
 <div id="site" inert>
 <nav class="nav" aria-label="Main navigation"><div class="nav-inner"><a class="brand" href="#home">K · FAMILY</a><button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰ Menu</button><div class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#blessings">Blessings</a><a href="#couples">Our Couples</a><a href="#events">Events</a><a href="#rsvp">RSVP</a></div></div></nav>
-<header class="hero texture" id="home"><svg class="corner tl" aria-hidden="true"><use href="#flower"/></svg><svg class="corner tr" aria-hidden="true"><use href="#flower"/></svg><svg class="corner bl" aria-hidden="true"><use href="#flower"/></svg><svg class="corner br" aria-hidden="true"><use href="#flower"/></svg><svg class="lantern left" aria-hidden="true"><use href="#lantern"/></svg><svg class="lantern right" aria-hidden="true"><use href="#lantern"/></svg><div class="hero-arch"><svg class="crescent" style="color:var(--bright)" aria-hidden="true"><use href="#moon"/></svg><p class="arabic hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><small>In the name of Allah, the Most Gracious, the Most Merciful</small><div class="line"></div><span class="eyebrow">Together with our families</span><h1 class="hero-title" id="mainHeading" tabindex="-1">Walima <em>Reception</em></h1><p class="hero-sub">Celebrating the unions of</p><p style="font:500 clamp(1.55rem,4vw,2.5rem)/1.2 var(--serif)">Ubaidullah &amp; Kashish<br><span style="color:var(--bright);font-style:italic;font-size:.8em">and</span><br>Atiullah &amp; Sabana</p><p class="hero-date">Friday, 8 January 2027</p><p class="hero-location">7:00 PM – Midnight · Mazgaon, Mumbai</p><a class="btn light" href="#events" style="margin-top:25px">Explore the Celebration ↓</a><a class="scrollcue" href="#blessings">Scroll to discover</a></div></header>
+<header class="hero texture" id="home"><svg class="corner tl" aria-hidden="true"><use href="#rose-bouquet"/></svg><svg class="corner tr" aria-hidden="true"><use href="#rose-bouquet"/></svg><svg class="corner bl" aria-hidden="true"><use href="#rose-bouquet"/></svg><svg class="corner br" aria-hidden="true"><use href="#rose-bouquet"/></svg><svg class="lantern left" aria-hidden="true"><use href="#lantern"/></svg><svg class="lantern right" aria-hidden="true"><use href="#lantern"/></svg><div class="hero-arch"><svg class="crescent" style="color:var(--bright)" aria-hidden="true"><use href="#moon"/></svg><p class="arabic hero-bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><small>In the name of Allah, the Most Gracious, the Most Merciful</small><div class="line"></div><span class="eyebrow">Together with our families</span><h1 class="hero-title" id="mainHeading" tabindex="-1">Walima <em>Reception</em></h1><p class="hero-sub">Celebrating the unions of</p><p style="font:500 clamp(1.55rem,4vw,2.5rem)/1.2 var(--serif)">Ubaidullah &amp; Kashish<br><span style="color:var(--bright);font-style:italic;font-size:.8em">and</span><br>Atiullah &amp; Sabana</p><p class="hero-date">Friday, 8 January 2027</p><p class="hero-location">7:00 PM – Midnight · Mazgaon, Mumbai</p><a class="btn light" href="#events" style="margin-top:25px">Explore the Celebration ↓</a><a class="scrollcue" href="#blessings">Scroll to discover</a></div></header>
 <main>
 <section class="section verse texture" id="blessings"><div class="narrow reveal"><span class="eyebrow">In the light of the Holy Quran</span><h2>Love &amp; Mercy</h2><p class="muted">A blessed union, written with love and sealed with prayers.</p><div class="arched-panel"><svg style="width:38px;height:38px;color:var(--gold);margin:0 auto 18px" aria-hidden="true"><use href="#starsymbol"/></svg><p class="arabic" lang="ar" dir="rtl">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</p><div class="line"></div><p class="verse-translation">“And among His signs is that He created for you spouses from among yourselves so that you may find comfort in them. And He has placed between you affection and mercy.”</p><span class="eyebrow" style="margin:0">Surah Ar-Rum · Quran 30:21 (excerpt)</span></div></div></section>
 <section class="section families" id="couples"><div class="wrap reveal"><span class="eyebrow">With heartfelt blessings</span><h2>Two Beautiful Unions</h2><p class="family-intro">Mr. Abbas Amanullah Khan, together with the Khan family, joyfully invites you to celebrate the Walima reception of his beloved sons. Your gracious presence and duas will make our celebration truly special.</p><div class="couples"><article class="couple-card"><svg style="width:55px;height:65px;color:var(--gold);margin:0 auto 15px" aria-hidden="true"><use href="#archsymbol"/></svg><span class="eyebrow">The first couple</span><h3>Ubaidullah Abbas Khan<span>&amp;</span>Kashish Naaz Khan</h3><div class="line"></div><p class="parents">Son of Mr. Abbas Amanullah Khan</p><p class="parents">Daughter of Mr. Taufique Inayat Khan</p></article><article class="couple-card"><svg style="width:55px;height:65px;color:var(--gold);margin:0 auto 15px" aria-hidden="true"><use href="#archsymbol"/></svg><span class="eyebrow">The second couple</span><h3>Atiullah Abbas Khan<span>&amp;</span>Sabana Khan</h3><div class="line"></div><p class="parents">Son of Mr. Abbas Amanullah Khan</p><p class="parents">Daughter of Mr. Ali Ahmad Khan</p></article></div><p class="blessing-list"><strong>With the blessings of our elders</strong><br>Late Amanullah Khan · Shamsullah Khan · Late Abdul Rab Khan · Late Abdul Hayy Khan · Shahma Abdul Rab Khan &amp; Brothers</p></div></section>
